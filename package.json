@@ -1,0 +1,29 @@
+{
+  "name": "@local/codex-quota-watch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Watches OpenAI's Codex usage limits on a daily schedule and mails only confirmed official changes.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "smtp.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

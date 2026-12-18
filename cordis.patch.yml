@@ -1,0 +1,20 @@
+# Bundle patch for @local/codex-quota-watch: inserts the Host plugin row.
+# Every field below is optional; the plugin falls back to the same values.
+#
+# 首次使用必须把邮箱占位符改成自己的：
+#   recipient  = 收件邮箱（提醒邮件发到这里）
+#   smtp.user  = 发信邮箱（QQ 邮箱 SMTP 登录账号，授权码属于它）
+# 也可在会话里让代理调用 codex_quota_config（参数 recipient、smtpUser）。
+- insert:
+    - id: codex-quota-watch
+      name: '@local/codex-quota-watch'
+      config:
+        recipient: 'your-email@example.com'
+        timeZone: Asia/Shanghai
+        cronExpression: '0 17,20,0 * * *'
+        reportAlways: false
+        smtp:
+          host: smtp.qq.com
+          port: 465
+          secure: true
+          user: 'your-email@example.com'

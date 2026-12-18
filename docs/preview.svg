@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A twice-daily schedule delivering a confirmed quota change to an inbox">
+  <rect width="640" height="300" fill="#F8FAFC"/>
+
+  <path d="M60 76a18 18 0 0 1 18-18h166a18 18 0 0 1 18 18v148a18 18 0 0 1-18 18H78a18 18 0 0 1-18-18z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <path d="M60 76a18 18 0 0 1 18-18h166a18 18 0 0 1 18 18v24H60z" fill="#1D4ED8"/>
+  <circle cx="86" cy="79" r="4.6" fill="#BFDBFE"/>
+  <circle cx="104" cy="79" r="4.6" fill="#BFDBFE"/>
+  <circle cx="234" cy="79" r="4.6" fill="#BFDBFE"/>
+
+  <g fill="#CBD5E1">
+    <rect x="82" y="120" width="30" height="24" rx="6"/>
+    <rect x="124" y="120" width="30" height="24" rx="6"/>
+    <rect x="166" y="120" width="30" height="24" rx="6"/>
+    <rect x="208" y="120" width="30" height="24" rx="6"/>
+    <rect x="82" y="156" width="30" height="24" rx="6"/>
+    <rect x="124" y="156" width="30" height="24" rx="6"/>
+    <rect x="166" y="156" width="30" height="24" rx="6"/>
+  </g>
+  <rect x="208" y="156" width="30" height="24" rx="6" fill="#1D4ED8"/>
+
+  <circle cx="104" cy="206" r="17" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="3"/>
+  <path d="M104 196v10h7" fill="none" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="176" cy="206" r="17" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+  <path d="M176 196v10" fill="none" stroke="#B45309" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="176" cy="207" r="1.8" fill="#B45309"/>
+
+  <path d="M266 162h52" fill="none" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <path d="M310 152l12 10-12 10" fill="none" stroke="#94A3B8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M350 92h192a18 18 0 0 1 18 18v82a18 18 0 0 1-18 18H350a18 18 0 0 1-18-18v-82a18 18 0 0 1 18-18z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <path d="M336 112l92 58 92-58" fill="none" stroke="#1D4ED8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M336 196l66-52M524 196l-66-52" fill="none" stroke="#DBEAFE" stroke-width="4" stroke-linecap="round"/>
+
+  <circle cx="500" cy="110" r="28" fill="#16A34A"/>
+  <path d="M488 110l9 9 16-18" fill="none" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M462 62c0-7 5-12 12-12s12 5 12 12c0 9 3 10 5 13h-34c2-3 5-4 5-13z" fill="#F59E0B"/>
+  <path d="M469 78a5 5 0 0 0 10 0" fill="none" stroke="#B45309" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M450 58l-7-4M498 58l7-4" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round"/>
+</svg>

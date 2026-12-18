@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Codex quota watch">
+  <rect x="4.6" y="11.2" width="20.8" height="15.2" rx="3.2" fill="#DBEAFE" stroke="#2563EB" stroke-width="2.1"/>
+  <path d="M6.2 13.4 15 19.8l8.8-6.4" fill="none" stroke="#2563EB" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="27.2" cy="10.6" r="6.1" fill="#F59E0B"/>
+  <path d="M27.2 7.4v3.2l2.3 1.4" fill="none" stroke="#7C2D12" stroke-width="1.7" stroke-linecap="round"/>
+</svg>

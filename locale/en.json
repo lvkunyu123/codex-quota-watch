@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Codex quota watch",
+    "description": "Checks Codex usage limits at the configured times (by default 17:00, 20:00 and 24:00 Beijing time): official pages first (changelog, help-center usage articles, announcements, status page), then a wider sweep of Reddit, Hacker News, GitHub and the press, with every finding graded official / credible / unconfirmed. It mails the change, its effective time and the evidence links to the subscriber address only when an official limit change is confirmed to take effect within 24 hours of the run; otherwise nothing is sent and the findings stay in the monitoring session. The shipped mailbox is a placeholder (your-email@example.com): before first use call codex_quota_config to set recipient and smtpUser to your own address, then save the QQ Mail SMTP authorization code with codex_quota_setup (kept in the DSH credential store, never in configuration). Schedule and mailing rule are configurable with codex_quota_config. The task lives on the Automation tasks page. Each run makes one model request with several web lookups. Unofficial tool, not affiliated with OpenAI.",
+    "detail": "docs/DETAIL.md"
+  }
+}

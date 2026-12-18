@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Codex 额度监测",
+    "description": "按配置的时间（默认北京时间每天 17:00、20:00、24:00）巡检 Codex 额度：先核对官方渠道（更新日志、帮助中心用量文章、官方公告、状态页），再用全网检索补充 Reddit、Hacker News、GitHub 与媒体线索，并按官方确认 / 高度可信 / 待证实分级。只有确认存在官方额度调整、且生效时间落在本次唤起后 24 小时内，才把结论、调整内容、生效时间与证据链接邮件发到订阅邮箱；没有确认就不发信，动态只留在监测会话里。仓库里的邮箱是占位符 your-email@example.com：首次使用必须用 codex_quota_config 把 recipient（收件）与 smtpUser（发信）改成自己的邮箱，并用 codex_quota_setup 保存 QQ 邮箱 SMTP 授权码（授权码只存在 DSH 凭据库、不写入配置）。检查时间、发信规则也可用 codex_quota_config 修改。定时任务在「自动化任务」页。每次检查会发起一轮模型请求与多轮联网检索。非官方工具，与 OpenAI 无关联。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
