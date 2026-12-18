@@ -1,4 +1,4 @@
-# Codex 额度监测（@local/codex-quota-watch）
+# Codex 额度更新监测（@local/codex-quota-watch）
 
 > **非官方工具，与 OpenAI 无关联。** 只读取公开页面 / 公开接口，只给你自己配置的邮箱发信；请保持低频使用，不要绕过访问限制，不要群发或转卖数据。
 
@@ -24,9 +24,9 @@
 | `recipient` | 你的收件邮箱 | 提醒邮件发到这里 |
 | `smtp.user` | 你的发信邮箱 | QQ 邮箱 SMTP 登录账号，授权码必须属于这个邮箱 |
 
-### 改法一：在会话里让代理改（推荐）
+### 改法一：在会话里让agent改（推荐）
 
-对代理说：
+对agent说：
 
 > 用 codex_quota_config，把 recipient 和 smtpUser 都改成 yourname@qq.com
 
